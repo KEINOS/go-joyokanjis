@@ -1,6 +1,6 @@
 module github.com/KEINOS/go-joyokanjis
 
-go 1.19
+go 1.25.0
 
 require github.com/goccy/go-json v0.10.0
 
@@ -12,7 +12,7 @@ require (
 	github.com/stretchr/testify v1.8.1
 	github.com/zenizh/go-capturer v0.0.0-20211219060012-52ea6c8fed04
 	golang.org/x/exp v0.0.0-20230203172020-98cc5a0785f9
-	golang.org/x/text v0.7.0
+	golang.org/x/text v0.39.0
 )
 
 require (
